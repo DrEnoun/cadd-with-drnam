@@ -118,3 +118,6 @@ Please add the full reference for the structure from the RCSB page (the entry's 
 
 ## Teaching content
 The protein and celecoxib are real. All docking poses, scores and the compounds A, B and C are **mock**. The science and wording should be reviewed by the lecturer before use. Parts of the software were written with an AI coding assistant (Claude) under the author's direction.
+
+## Licence
+The code is free to use under the [MIT licence](LICENSE). The logos in `brand/` stay with their owners (see `brand/README.md`).

@@ -16,3 +16,7 @@ Brand colours (Navy lime neon, from the Dr. NAM Science Decks design system):
 
 Raw link (any public repo, `main` branch):
 `https://raw.githubusercontent.com/DrEnoun/phd115-nam/main/brand/chemistry-with-dr-nam-logo.png`
+
+## Logos and licence
+
+The code in this repo uses the MIT licence. The logos in this folder (the UiTM logos and the "Chemistry with Dr. NAM" badge) are not part of it. They stay with their owners.
